@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upepo Digital | Growth Marketing for Kenyan Brands</title>
+  <meta name="description" content="We help Kenyan SMEs and enterprises dominate social media, Google search, and WhatsApp sales." />
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#0B1310',
+              green: '#008751',
+              accent: '#E53E3E',
+              gold: '#F59E0B',
+              light: '#F4FBF7'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans text-gray-800 bg-white antialiased selection:bg-brand-green selection:text-white">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="fixed w-full top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2">
+          <div class="w-10 h-10 bg-brand-green rounded-xl flex items-center justify-center text-white font-extrabold text-xl shadow-md">
+            U
+          </div>
+          <span class="font-extrabold text-xl tracking-tight text-brand-dark">
+            Upepo<span class="text-brand-green">Digital</span>
+          </span>
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-600">
+          <a href="#services" class="hover:text-brand-green transition">Services</a>
+          <a href="#results" class="hover:text-brand-green transition">Case Studies</a>
+          <a href="#pricing" class="hover:text-brand-green transition">Packages (KES)</a>
+          <a href="#contact" class="px-5 py-2.5 bg-brand-dark text-white rounded-full hover:bg-brand-green transition shadow-sm">
+            Book Free Audit
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-gray-600 hover:bg-gray-100 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100 px-4 pt-2 pb-6 space-y-3 shadow-lg">
+      <a href="#services" class="block py-2 text-base font-medium text-gray-700 hover:text-brand-green">Services</a>
+      <a href="#results" class="block py-2 text-base font-medium text-gray-700 hover:text-brand-green">Case Studies</a>
+      <a href="#pricing" class="block py-2 text-base font-medium text-gray-700 hover:text-brand-green">Packages (KES)</a>
+      <a href="#contact" class="block w-full text-center py-3 bg-brand-green text-white font-semibold rounded-xl">Book Free Audit</a>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="pt-32 pb-20 lg:pt-44 lg:pb-28 bg-gradient-to-b from-brand-light to-white overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-green-100 text-brand-green text-xs sm:text-sm font-bold tracking-wide uppercase">
+            <span class="w-2 h-2 rounded-full bg-brand-green animate-ping"></span>
+            Built for Kenyan Businesses 🇰🇪
+          </div>
+          
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-brand-dark leading-[1.12] tracking-tight">
+            Turn Kenyan Scrolls Into <span class="text-brand-green underline decoration-brand-gold/60 decoration-4 underline-offset-4">M-Pesa Sales.</span>
+          </h1>
+          
+          <p class="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Likes don't pay rent in Nairobi. We build data-driven TikTok, Instagram, Google Search, and WhatsApp marketing funnels tailored specifically for the Kenyan consumer.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+            <a href="#contact" class="px-8 py-4 bg-brand-green text-white font-bold rounded-xl shadow-lg shadow-green-900/20 hover:bg-green-700 hover:-translate-y-0.5 transition text-center">
+              Get Your Free Growth Plan
+            </a>
+            <a href="#pricing" class="px-8 py-4 bg-white text-brand-dark border border-gray-200 font-bold rounded-xl hover:border-brand-green hover:text-brand-green transition text-center">
+              View Packages (KES)
+            </a>
+          </div>
+
+          <!-- Trust Metrics -->
+          <div class="pt-8 grid grid-cols-3 gap-4 border-t border-gray-200/80 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <p class="text-2xl sm:text-3xl font-extrabold text-brand-dark">120+</p>
+              <p class="text-xs sm:text-sm text-gray-500 font-medium">KE Brands Scaled</p>
+            </div>
+            <div>
+              <p class="text-2xl sm:text-3xl font-extrabold text-brand-dark">4.2x</p>
+              <p class="text-xs sm:text-sm text-gray-500 font-medium">Avg. Ad ROAS</p>
+            </div>
+            <div>
+              <p class="text-2xl sm:text-3xl font-extrabold text-brand-dark">47</p>
+              <p class="text-xs sm:text-sm text-gray-500 font-medium">Counties Reached</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Card (Dashboard Mockup) -->
+        <div class="lg:col-span-5 relative">
+          <div class="bg-brand-dark text-white rounded-3xl p-6 sm:p-8 shadow-2xl border border-gray-800 relative z-10">
+            <div class="flex justify-between items-center mb-6">
+              <div>
+                <p class="text-xs text-gray-400 uppercase tracking-wider font-semibold">Live Client Campaign</p>
+                <h3 class="text-lg font-bold">Kilimani Apparel Store</h3>
+              </div>
+              <span class="px-3 py-1 bg-green-500/20 text-green-400 text-xs font-bold rounded-full">+284% Revenue</span>
+            </div>
+
+            <!-- Simulated Metrics -->
+            <div class="space-y-4">
+              <div class="bg-white/5 p-4 rounded-2xl border border-white/10 flex justify-between items-center">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-green-500/20 text-green-400 flex items-center justify-center font-bold">K</div>
+                  <div>
+                    <p class="text-sm font-semibold">WhatsApp Checkout Leads</p>
+                    <p class="text-xs text-gray-400">Via Meta & TikTok Ads</p>
+                  </div>
+                </div>
+                <p class="font-extrabold text-lg">1,420</p>
+              </div>
+
+              <div class="bg-white/5 p-4 rounded-2xl border border-white/10 flex justify-between items-center">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold">M</div>
+                  <div>
+                    <p class="text-sm font-semibold">M-Pesa Till Volume (30d)</p>
+                    <p class="text-xs text-gray-400">Attributed to Campaign</p>
+                  </div>
+                </div>
+                <p class="font-extrabold text-lg text-green-400">KES 1.85M</p>
+              </div>
+
+              <div class="bg-white/5 p-4 rounded-2xl border border-white/10">
+                <div class="flex justify-between text-xs mb-2">
+                  <span class="text-gray-400">Cost Per Acquisition (CPA)</span>
+                  <span class="text-green-400 font-bold">KES 140 (Down 45%)</span>
+                </div>
+                <div class="w-full bg-gray-700 rounded-full h-2">
+                  <div class="bg-brand-green h-2 rounded-full" style="width: 82%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Decorative blur -->
+          <div class="absolute -bottom-6 -right-6 w-64 h-64 bg-brand-green/20 rounded-full blur-3xl -z-0"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CLIENT LOGOS BAR ================= -->
+  <section class="py-10 border-y border-gray-100 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-6">Trusted by ambitious teams from Mombasa to Eldoret</p>
+      <div class="flex flex-wrap justify-center items-center gap-8 sm:gap-16 opacity-60 grayscale font-extrabold text-lg sm:text-xl text-gray-600">
+        <span>SAVANNAH COFFEE</span>
+        <span>NAIROBI HOMES</span>
+        <span>PWANI LOGISTICS</span>
+        <span>ZURI FINTECH</span>
+        <span>RIFT VALLEY AGRI</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES SECTION ================= -->
+  <section id="services" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-brand-green font-bold text-sm uppercase tracking-wider">What We Do</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-2">Marketing That Understands Kenya</h2>
+        <p class="text-gray-600 mt-4">Generic Western templates fail here. We craft localized campaigns built around mobile habits, Sheng/Swahili nuances, and trust.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Service 1 -->
+        <div class="p-8 rounded-3xl border border-gray-100 bg-gray-50/50 hover:bg-white hover:shadow-xl hover:border-green-100 transition duration-300">
+          <div class="w-12 h-12 bg-green-100 text-brand-green rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-brand-dark mb-3">TikTok & Reels Growth</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Kenya leads Africa in TikTok engagement. We script, shoot, and manage viral short-form content and creator partnerships that drive actual walk-ins and online orders.
+          </p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="p-8 rounded-3xl border border-gray-100 bg-gray-50/50 hover:bg-white hover:shadow-xl hover:border-green-100 transition duration-300">
+          <div class="w-12 h-12 bg-green-100 text-brand-green rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-brand-dark mb-3">WhatsApp & M-Pesa Funnels</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Stop losing customers to clunky checkout pages. We connect Click-to-WhatsApp ads with automated catalogs and instant M-Pesa STK Push payment links.
+          </p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="p-8 rounded-3xl border border-gray-100 bg-gray-50/50 hover:bg-white hover:shadow-xl hover:border-green-100 transition duration-300">
+          <div class="w-12 h-12 bg-green-100 text-brand-green rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-brand-dark mb-3">Local Google SEO & Maps</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Rank #1 when someone searches <em>"best dentist in Westlands"</em> or <em>"car hire Mombasa"</em>. We optimize your website and Google Business Profile for high-intent buyers.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CASE STUDIES / RESULTS ================= -->
+  <section id="results" class="py-20 bg-brand-dark text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-4">
+        <div>
+          <span class="text-green-400 font-bold text-sm uppercase tracking-wider">Proven Impact</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Real Numbers. Local Brands.</h2>
+        </div>
+        <a href="#contact" class="text-green-400 font-semibold hover:underline">Want results like these? Let's talk &rarr;</a>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Case 1 -->
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-8 hover:border-green-500/40 transition">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 bg-white/10 rounded-full text-xs font-semibold">Real Estate • Kiambu Road</span>
+            <span class="text-green-400 font-extrabold text-xl">14 Units Sold</span>
+          </div>
+          <h3 class="text-2xl font-bold mb-3">Ridgeways Luxury Villas</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-6">
+            Replaced generic brochures with targeted LinkedIn and Instagram drone tours aimed at Kenyan diaspora investors in the UK, US, and UAE.
+          </p>
+          <div class="grid grid-cols-2 gap-4 pt-4 border-t border-white/10 text-sm">
+            <div><span class="text-gray-400 block">Ad Spend:</span> <strong>KES 450,000</strong></div>
+            <div><span class="text-gray-400 block">Qualified Leads:</span> <strong>310+ Diaspora Buyers</strong></div>
+          </div>
+        </div>
+
+        <!-- Case 2 -->
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-8 hover:border-green-500/40 transition">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 bg-white/10 rounded-full text-xs font-semibold">Hospitality • Diani Beach</span>
+            <span class="text-green-400 font-extrabold text-xl">92% Occupancy</span>
+          </div>
+          <h3 class="text-2xl font-bold mb-3">Bahari Boutique Eco-Resort</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-6">
+            Partnered with 6 Nairobi lifestyle creators and launched SGR-weekend getaway packages promoted via TikTok Spark Ads during low season.
+          </p>
+          <div class="grid grid-cols-2 gap-4 pt-4 border-t border-white/10 text-sm">
+            <div><span class="text-gray-400 block">Direct Bookings:</span> <strong>+195% YoY</strong></div>
+            <div><span class="text-gray-400 block">OTA Commissions Saved:</span> <strong>KES 1.2M</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRICING SECTION (KES) ================= -->
+  <section id="pricing" class="py-20 lg:py-28 bg-brand-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-brand-green font-bold text-sm uppercase tracking-wider">Transparent Pricing</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark mt-2">Packages Tailored for Every Stage</h2>
+        <p class="text-gray-600 mt-3">No hidden agency fees. Pay easily via Bank Transfer or Lipa na M-Pesa.</p>
+
+        <!-- Billing Toggle -->
+        <div class="mt-8 inline-flex items-center bg-white p-1.5 rounded-full border border-gray-200 shadow-sm">
+          <button id="btn-monthly" class="px-5 py-2 rounded-full text-sm font-bold bg-brand-green text-white transition">Monthly</button>
+          <button id="btn-quarterly" class="px-5 py-2 rounded-full text-sm font-bold text-gray-600 hover:text-brand-dark transition">Quarterly (Save 15%)</button>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8 items-stretch">
+        <!-- Tier 1 -->
+        <div class="bg-white rounded-3xl p-8 border border-gray-200 flex flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold text-brand-dark">Biashara Starter</h3>
+            <p class="text-sm text-gray-500 mt-1">Ideal for growing SMEs & retail shops.</p>
+            <div class="my-6">
+              <span class="text-4xl font-extrabold text-brand-dark price-value" data-monthly="KES 35,000" data-quarterly="KES 29,750">KES 35,000</span>
+              <span class="text-gray-500 text-sm">/month</span>
+            </div>
+            <ul class="space-y-3 text-sm text-gray-600 mb-8">
+              <li class="flex items-center gap-2"><span class="text-brand-green font-bold">✓</span> 12 Custom Posts / Reels Monthly</li>
+              <li class="flex items-center gap-2"><span class="text-brand-green font-bold">✓</span> Meta (IG & FB) Ads Management</li>
+              <li class="flex items-center gap-2"><span class="text-brand-green font-bold">✓</span> Google Business Profile Optimization</li>
+              <li class="flex items-center gap-2"><span class="text-brand-green font-bold">✓</span> Monthly Performance Report</li>
+            </ul>
+          </div>
+          <a href="#contact" class="block w-full py-3.5 text-center rounded-xl border-2 border-brand-dark font-bold text-brand-dark hover:bg-brand-dark hover:text-white transition">
+            Choose Biashara
+          </a>
+        </div>
+
+        <!-- Tier 2 (Popular) -->
+        <div class="bg-brand-dark text-white rounded-3xl p-8 border-2 border-brand-green shadow-2xl relative flex flex-col justify-between transform lg:-translate-y-4">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-brand-green text-white text-xs font-extrabold uppercase tracking-wider px-4 py-1.5 rounded-full">
+            Most Popular in Nairobi
+          </div>
+          <div>
+            <h3 class="text-xl font-bold">Ufanisi Growth</h3>
+            <p class="text-sm text-gray-400 mt-1">Full-funnel scaling for ambitious brands.</p>
+            <div class="my-6">
+              <span class="text-4xl font-extrabold text-white price-value" data-monthly="KES 75,000" data-quarterly="KES 63,750">KES 75,000</span>
+              <span class="text-gray-400 text-sm">/month</span>
+            </div>
+            <ul class="space-y-3 text-sm text-gray-300 mb-8">
+              <li class="flex items-center gap-2"><span class="text-green-400 font-bold">✓</span> 20 Posts + 8 Pro-Shot TikToks/Reels</li>
+              <li class="flex items-center gap-2"><span class="text-green-400 font-bold">✓</span> Meta, TikTok & Google Search Ads</li>
